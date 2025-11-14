@@ -22,13 +22,17 @@ function RouteGuard({children}: {children: React.ReactNode}){
 
 export default function RootLayout() {
   return (
-    <AuthProvider>
-      <RouteGuard>
-        <Stack>
-          <Stack.Screen name="(tabs)" options={{ headerShown: false }} />
-          <Stack.Screen name="auth" options={{ headerShown: false }} />
-        </Stack>
-      </RouteGuard>
-    </AuthProvider>
+
+    <Stack>
+      <Stack.Screen name="index" options={{headerShown: true}} />
+    </Stack>
+    // // <AuthProvider>
+    // //   <RouteGuard>
+    //     // <Stack>
+    //       {/* <Stack.Screen name="(tabs)" options={{ headerShown: false }} /> */}
+    //       {/* <Stack.Screen name="auth" options={{ headerShown: false }} /> */}
+    //     {/* </Stack>
+    //   </RouteGuard>
+    // </AuthProvider> */}
   );
 }
